@@ -1,0 +1,1 @@
+Run the main.cpp file on the microcontroller with all the correct connections in. The rest is just php files for the webpage: feeding_dashboard.php is the webpage showing the stats, analyze_feeding.php is the gemini call backend, insert_feeding_event.php allows entries to be entered into the database.
